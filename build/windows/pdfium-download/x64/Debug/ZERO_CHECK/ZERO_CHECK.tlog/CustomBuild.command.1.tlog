@@ -1,0 +1,10 @@
+^E:\FLUTTER PROJECTS\LIS HACL FOR SYNGULAR\LIS_HACL_DESKTOP_SYNGULAR\BUILD\WINDOWS\PDFIUM-DOWNLOAD\CMAKEFILES\2548F3E654F4D326203CF0B1EAD0F69B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SE:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download" "-BE:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/pdfium-download.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

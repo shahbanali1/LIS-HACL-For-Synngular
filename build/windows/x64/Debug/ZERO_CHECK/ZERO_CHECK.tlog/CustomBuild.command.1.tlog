@@ -1,0 +1,10 @@
+^E:\FLUTTER PROJECTS\LIS HACL FOR SYNGULAR\LIS_HACL_DESKTOP_SYNGULAR\BUILD\WINDOWS\CMAKEFILES\2DEDC0B76B83C87281576585DB20F037\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SE:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/windows" "-BE:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/lis_desktop_app.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

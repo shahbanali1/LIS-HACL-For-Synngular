@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/pdfium-download"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/2548f3e654f4d326203cf0b1ead0f69b/pdfium-download.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/e371bf8a67897fcafe12d909d1ebe966/pdfium-download-complete.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/dcacf488928ad7fa0dade4b773b02da9/pdfium-download-build.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/dcacf488928ad7fa0dade4b773b02da9/pdfium-download-configure.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/dcacf488928ad7fa0dade4b773b02da9/pdfium-download-download.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/dcacf488928ad7fa0dade4b773b02da9/pdfium-download-install.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/dcacf488928ad7fa0dade4b773b02da9/pdfium-download-mkdir.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/dcacf488928ad7fa0dade4b773b02da9/pdfium-download-patch.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/dcacf488928ad7fa0dade4b773b02da9/pdfium-download-test.rule"
+		},
+		{
+			"file" : "E:/Flutter Projects/LIS HACL For Syngular/lis_hacl_desktop_syngular/build/windows/pdfium-download/CMakeFiles/dcacf488928ad7fa0dade4b773b02da9/pdfium-download-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"pdfium-download"
+		],
+		"name" : "pdfium-download"
+	}
+}
